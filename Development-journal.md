@@ -8,6 +8,7 @@ npm run start
 
 rclone rcd --rc-no-auth
 
+```
 curl -X POST 'http://localhost:5572/config/listremotes'
 {
         "remotes": [
@@ -17,7 +18,9 @@ curl -X POST 'http://localhost:5572/config/listremotes'
                 "s20"
         ]
 }
+```
 
+```
 curl -X POST 'http://localhost:5572/operations/list?fs=01:&remote='
 {
         "list": [
@@ -50,5 +53,5 @@ curl -X POST 'http://localhost:5572/operations/list?fs=01:&remote='
                 },
         ]
 }
-
+```
 
