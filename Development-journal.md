@@ -55,3 +55,15 @@ curl -X POST 'http://localhost:5572/operations/list?fs=01:&remote='
 }
 ```
 
+```
+curl -X POST 'http://localhost:5572/operations/list?fs=01:'
+{
+        "error": "Didn't find key \"remote\" in input",
+        "input": {
+                "fs": "01:"
+        },
+        "path": "operations/list",
+        "status": 400
+}
+```
+
