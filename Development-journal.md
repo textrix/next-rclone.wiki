@@ -8,7 +8,7 @@ npm run start
 
 rclone rcd --rc-no-auth
 
-```
+```json
 curl -X POST 'http://localhost:5572/config/listremotes'
 {
         "remotes": [
@@ -20,7 +20,7 @@ curl -X POST 'http://localhost:5572/config/listremotes'
 }
 ```
 
-```
+```json 
 curl -X POST 'http://localhost:5572/operations/list?fs=01:&remote='
 {
         "list": [
@@ -55,15 +55,13 @@ curl -X POST 'http://localhost:5572/operations/list?fs=01:&remote='
 }
 ```
 
-```
+```json
 curl -X POST 'http://localhost:5572/operations/about?fs=01:'
 {
-        "error": "Didn't find key \"remote\" in input",
-        "input": {
-                "fs": "01:"
-        },
-        "path": "operations/list",
-        "status": 400
+        "free": 4652485937589,
+        "total": 5497558138880,
+        "trashed": 10291000430,
+        "used": 834781200861
 }
 ```
 
