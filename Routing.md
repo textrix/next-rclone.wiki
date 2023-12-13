@@ -8,5 +8,5 @@ https://next-rclone.com/api/rclone/[...url_segment]
 
 https://next-rclone.com/signin
 
-https://next-rclone.com/{fs}/{remote}
+https://next-rclone.com/[[...url_segment]] # {fs}/{remote}
 ```
