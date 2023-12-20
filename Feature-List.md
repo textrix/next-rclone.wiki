@@ -31,3 +31,5 @@ REST API
 <!-- https://remaster.com/img/blog/next-auth/flow.png -->
 ![image](https://github.com/textrix/next-rclone/assets/76541291/5b741e38-2ba6-49c7-b88d-3adcdaf777c3)
 
+https://blog.tiga.tech/posts/rclone-grafana/
+
