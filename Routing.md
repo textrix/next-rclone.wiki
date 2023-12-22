@@ -24,4 +24,7 @@ https://next-rclone.com/download/[[...url_segment]] # {fs}/{remote}
   webdav
     https://next-rclone.com/dav/fs/A/B/C.bin
 
+  share (view, download only? upload?)
+    https://next-rclone.com/share/fs/A/B/C.bin
+
 ```
