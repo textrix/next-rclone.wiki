@@ -26,5 +26,6 @@ https://next-rclone.com/download/[[...url_segment]] # {fs}/{remote}
 
   share (view, download only? upload?)
     https://next-rclone.com/share/fs/A/B/C.bin
+    https://next-rclone.com/share?token=kdjfklsajdf....jksdafjAvhj # encrypt path, exp., password? email?
 
 ```
